@@ -2,7 +2,7 @@
 
 Bra-Ket notation is used to represent vectors in Quantum Physics. [Read more](https://www.mathsisfun.com/physics/bra-ket-notation.html#:~:text=The%20bra%2Dket%20notation%20is,magnitude%20of%20its%20vector%20squared.)
 
-![img](images\bra-ket1.jpg)
+![img]()
 
 ###### Some properties of bra-ket
 
