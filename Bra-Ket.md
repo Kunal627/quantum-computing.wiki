@@ -2,12 +2,12 @@
 
 Bra-Ket notation is used to represent vectors in Quantum Physics. [Read more](https://www.mathsisfun.com/physics/bra-ket-notation.html#:~:text=The%20bra%2Dket%20notation%20is,magnitude%20of%20its%20vector%20squared.)
 
-![img]()
+![img](images/bra-ket1.jpg)
 
 ###### Some properties of bra-ket
 
 * Complex conjugate of bra is ket. Reverse holds true. Why complex conjugate, because the elements in the state vector can be complex, imaginary or real.
-* A state vecor can have n states. eg. Coin Toss will have 2 states
+* A state vector can have n states. eg. Coin Toss will have 2 states
 
   ![alt text for screen readers](images/bra-ket2.jpg "Text to show on mouseover")
 * throw of a dice will have 6 states
