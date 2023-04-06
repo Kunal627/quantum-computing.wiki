@@ -9,7 +9,7 @@
 
 **Single Qubit Gates**
 
-* [Single Qubit Gates](https://github.com/Kunal627/quantum-computing/wiki/Not-gate)
+* [Not Gate](https://github.com/Kunal627/quantum-computing/wiki/not-gate1.jpg)
 
 **Resources**
 
