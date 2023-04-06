@@ -2,10 +2,14 @@
 
 * [Home](https://github.com/Kunal627/quantum-computing/wiki)
 
-**Single Qubit Gates**
+**Qubits and Bra-ket**
 
 * [Bra-Ket](https://github.com/Kunal627/quantum-computing/wiki/Bra-Ket)
 * [Qubit vs Classical bit](https://github.com/Kunal627/quantum-computing/wiki/Qubit)
+
+**Single Qubit Gates**
+
+* [Single Qubit Gates](https://github.com/Kunal627/quantum-computing/wiki/Not-gate)
 
 **Resources**
 
