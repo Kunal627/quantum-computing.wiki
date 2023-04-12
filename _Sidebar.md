@@ -10,6 +10,7 @@
 **Single Qubit Gates**
 
 * [Not Gate](https://github.com/Kunal627/quantum-computing/wiki/Not-gate)
+* [Hadamard Gate](https://github.com/Kunal627/quantum-computing/wiki/Hadamard-gate)
 
 **Resources**
 
