@@ -11,6 +11,7 @@
 
 * [Not Gate](https://github.com/Kunal627/quantum-computing/wiki/Not-gate)
 * [Hadamard Gate](https://github.com/Kunal627/quantum-computing/wiki/Hadamard-gate)
+* [Quantum Gates properties](https://github.com/Kunal627/quantum-computing/wiki/Properties-gate)
 
 **Resources**
 
