@@ -1,3 +1,3 @@
 ###### Properties of Quantum Gates
 
-![img]()
+![img](images/gate-properties)
