@@ -13,6 +13,10 @@
 * [Hadamard Gate](https://github.com/Kunal627/quantum-computing/wiki/Hadamard-gate)
 * [Quantum Gates properties](https://github.com/Kunal627/quantum-computing/wiki/Properties-gate)
 
+**Multi Qubit Gates**
+
+* [CNOT Gate](https://github.com/Kunal627/quantum-computing/wiki/CNOT-gate)
+
 **Resources**
 
 * [Resources](https://github.com/Kunal627/quantum-computing/wiki/Resources)
