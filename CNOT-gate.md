@@ -1,5 +1,5 @@
 CNOT Gate
 
-![img](images/CNOT1.jpg)
+![img](images/cnot1.jpg)
 
-![img](images/CNOT2.jpg)
+![img](images/cnot2.jpg)
